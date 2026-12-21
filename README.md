@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ff7a18,100:af002d&height=180&section=header&text=onbullgameshit&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Game%20%26%20Web%20Developer&descAlignY=58&descSize=16" alt="onbullgameshit" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ff7a18,100:af002d&height=180&section=header&text=onbullgameshit&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Game%20and%20Web%20Developer&descAlignY=58&descSize=16" alt="onbullgameshit" />
 
 ### About
 
