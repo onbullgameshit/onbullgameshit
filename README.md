@@ -10,11 +10,12 @@ I make games you can play in the browser, small interactive 3D worlds, and websi
 
 ### Stack
 
+<div align="center">
 <table>
   <tr>
-    <th width="33%">Game</th>
-    <th width="33%">Web</th>
-    <th width="33%">Tools</th>
+    <th width="200">Game</th>
+    <th width="200">Web</th>
+    <th width="200">Tools</th>
   </tr>
   <tr>
     <td align="center">
@@ -37,6 +38,7 @@ I make games you can play in the browser, small interactive 3D worlds, and websi
     </td>
   </tr>
 </table>
+</div>
 
 ### Activity
 
